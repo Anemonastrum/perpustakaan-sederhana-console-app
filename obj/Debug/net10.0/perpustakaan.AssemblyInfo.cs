@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("perpustakaan")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f77c721ea5291c59b28bba3b5c29420cb04d2a15")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1fb800211433d3eecb9e5c4f60f9312b006b8d0e")]
 [assembly: System.Reflection.AssemblyProductAttribute("perpustakaan")]
 [assembly: System.Reflection.AssemblyTitleAttribute("perpustakaan")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
