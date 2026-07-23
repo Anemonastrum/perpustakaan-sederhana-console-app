@@ -1,0 +1,14 @@
+/Users/anemona/Matkul/Pemrograman/perpustakaan/bin/Debug/net10.0/perpustakaan
+/Users/anemona/Matkul/Pemrograman/perpustakaan/bin/Debug/net10.0/perpustakaan.deps.json
+/Users/anemona/Matkul/Pemrograman/perpustakaan/bin/Debug/net10.0/perpustakaan.runtimeconfig.json
+/Users/anemona/Matkul/Pemrograman/perpustakaan/bin/Debug/net10.0/perpustakaan.dll
+/Users/anemona/Matkul/Pemrograman/perpustakaan/bin/Debug/net10.0/perpustakaan.pdb
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/perpustakaan.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/perpustakaan.AssemblyInfoInputs.cache
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/perpustakaan.AssemblyInfo.cs
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/perpustakaan.csproj.CoreCompileInputs.cache
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/perpustakaan.dll
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/refint/perpustakaan.dll
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/perpustakaan.pdb
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/perpustakaan.genruntimeconfig.cache
+/Users/anemona/Matkul/Pemrograman/perpustakaan/obj/Debug/net10.0/ref/perpustakaan.dll
